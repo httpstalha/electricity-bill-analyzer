@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+eval/results.json
+data/synthetic_households.json
+*.egg-info/
+dist/
+build/

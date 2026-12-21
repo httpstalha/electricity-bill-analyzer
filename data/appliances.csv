@@ -1,0 +1,8 @@
+name,watts,quantity,hours_per_day,days_per_month
+ac_inverter_1_5ton,1500,1,8,30
+ceiling_fan,75,4,14,30
+fridge,150,1,12,30
+led_bulb,12,8,6,30
+water_pump_1hp,750,1,1,30
+tv_led_43,80,1,5,30
+washing_machine,500,1,1,30
